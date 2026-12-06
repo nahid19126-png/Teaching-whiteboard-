@@ -1,0 +1,8 @@
+{
+  "name": "Smart Drawing & Teaching Board",
+  "description": "A clean, fast, stylus-and-touch-ready smart drawing and teaching board for notes, math, statistics, and interactive graphs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
